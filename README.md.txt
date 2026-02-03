@@ -20,6 +20,15 @@ Os exercicios fazem parte do meu processo de aprendizagem em programacao e tem c
 
 ## Lista de exercicios
 
+01. Verificacao se um numero e negativo ou nao  
+02. Verificacao se um numero e par ou impar  
+03. Verificacao de numeros multiplos  
+04. Calculo da duracao de um jogo  
+05. Calculo do valor da conta a pagar  
+06. Verificacao de intervalo de valores  
+07. Determinacao de quadrante no plano cartesiano  
+08. Calculo de imposto de renda  
+
 1. Calculo do quadrado de um numero real  
 2. Conversao de temperatura de Celsius para Fahrenheit  
 3. Soma dos quadrados de tres valores  
